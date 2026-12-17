@@ -1,21 +1,21 @@
 # 贡献者贡献记录（Contributors）
 
-- 生成时间：2026-12-17 19:21:09 +0800
+- 生成时间：2026-12-17 21:20:00 +0800
 - 生成方式：基于本仓库本地 git 历史自动统计（`git shortlog -sne`、`git log --numstat`）
 - 仓库：<https://github.com/WangLX222/dct-watermark-defense>
-- 统计范围：本地 `main` 分支截至生成时的全部提交（后续提交可用同一命令重新统计）
+- 统计范围：`main` 分支截至生成时的全部提交（本地提交；本轮尚未 push 到远端）
 
 ## 1. git shortlog -sne 原始输出
 
 ```text
-     3	WangLX222 <WangLX222@users.noreply.github.com>
+     5	WangLX222 <WangLX222@users.noreply.github.com>
 ```
 
 ## 2. 贡献者总览
 
 | 贡献者（Git 作者） | 提交数 | 新增行 | 删除行 | 累计涉及文件数 | 主要贡献 |
 |---|---:|---:|---:|---:|---|
-| WangLX222 | 3 | 5595 | 253 | 45 | 仓库初始化、核心算法与 dctwm 工具包设计实现、测试/文档/打包与申报材料 |
+| WangLX222 | 5 | 5765 | 280 | 56 | 仓库初始化、核心算法与 dctwm 工具包设计实现、测试/文档/打包与申报材料 |
 
 > 说明：仓库目前仅有 1 位署名贡献者（Git 作者 `WangLX222`，对应 GitHub 账号 <https://github.com/WangLX222>），全部提交均由其完成；开发过程中使用了 AI 辅助编程（详见申报书与 README），AI 工具不作为 git 署名贡献者。
 
@@ -26,6 +26,8 @@
 | 1 | `a76029a` | 2026-12-17 | WangLX222 | Initial commit: DCT spread-spectrum watermark defense/detect (A10/D10) with local evaluation | 12 | 589 | 0 |
 | 2 | `89f6f65` | 2026-12-17 | WangLX222 | Add dctwm toolkit: CLI, API, benchmark, batch tools, tests, packaging and CI | 31 | 4356 | 198 |
 | 3 | `92680ae` | 2026-12-17 | WangLX222 | Document algorithm, code-size report, security audit and CLI demo | 5 | 650 | 55 |
+| 4 | `9d9efd3` | 2026-12-17 | WangLX222 | Add contributor record and code/terminal evidence screenshots | 11 | 124 | 0 |
+| 5 | `436361c` | 2026-12-17 | WangLX222 | Add TYPE_CHECKING declarations for injected backend symbols in blank.py | 7 | 46 | 27 |
 
 ### 各提交涉及文件
 
@@ -86,20 +88,44 @@
 - `docs/LOC_REPORT.md`（+63 / -0）
 - `docs/SECURITY_AUDIT.md`（+84 / -0）
 
+**`9d9efd3` — Add contributor record and code/terminal evidence screenshots**
+
+- `docs/CONTRIBUTORS.md`（+124 / -0）
+- `docs/images/code_01_submission_blank_defense.png`（+0 / -0）
+- `docs/images/code_02_submission_blank_detect.png`（+0 / -0）
+- `docs/images/code_03_runtime_engine.png`（+0 / -0）
+- `docs/images/code_04_metrics_ssim.png`（+0 / -0）
+- `docs/images/code_05_attacks_jpeg_blur.png`（+0 / -0）
+- `docs/images/code_06_cli_benchmark.png`（+0 / -0）
+- `docs/images/shot_cli_demo.png`（+0 / -0）
+- `docs/images/shot_git_contrib.png`（+0 / -0）
+- `docs/images/shot_loc_report.png`（+0 / -0）
+- `docs/images/shot_security_scan.png`（+0 / -0）
+
+**`436361c` — Add TYPE_CHECKING declarations for injected backend symbols in blank.py**
+
+- `README.md`（+2 / -2）
+- `docs/LOC_REPORT.md`（+6 / -6）
+- `docs/SECURITY_AUDIT.md`（+4 / -4）
+- `docs/images/code_01_submission_blank_defense.png`（+0 / -0）
+- `docs/images/code_02_submission_blank_detect.png`（+0 / -0）
+- `submission/blank.py`（+32 / -13）
+- `tools/make_screenshots.py`（+2 / -2）
+
 ## 4. 按顶层目录汇总（最新提交状态）
 
 | 目录/分组 | 文件数 | 新增行 | 删除行 | 说明 |
 |---|---:|---:|---:|---|
-| `(根目录)` | 9 | 315 | 253 | 根目录文件（README、evaluate.py、pyproject.toml、LICENSE 等） |
+| `(根目录)` | 9 | 177 | 200 | 根目录文件（README、evaluate.py、pyproject.toml、LICENSE 等） |
 | `.github` | 1 | 29 | 0 | GitHub Actions CI |
 | `backend` | 3 | 110 | 0 | 课程题包公共框架与公开练习数据 |
 | `dctwm` | 15 | 2563 | 0 | 独立开发核心工具包（15 个模块） |
-| `docs` | 4 | 510 | 0 | 算法文档、代码行数报告、安全审计、截图与贡献记录 |
+| `docs` | 15 | 497 | 10 | 算法文档、代码行数报告、安全审计、截图与贡献记录 |
 | `examples` | 1 | 73 | 0 | 第三方程序引用示例 |
 | `packaging` | 2 | 54 | 0 | PyInstaller 打包配置 |
-| `submission` | 1 | 86 | 0 | 课程提交实现 defense/detect |
+| `submission` | 1 | 32 | 13 | 课程提交实现 defense/detect |
 | `tests` | 6 | 655 | 0 | 单元测试（62 个用例） |
-| `tools` | 3 | 871 | 0 | 代码行数统计、安全扫描、证据截图工具 |
+| `tools` | 3 | 535 | 2 | 代码行数统计、安全扫描、证据截图工具 |
 
 ## 5. git log --shortstat 原始输出
 
@@ -113,6 +139,12 @@ a76029a 2026-12-17 WangLX222 Initial commit: DCT spread-spectrum watermark defen
 92680ae 2026-12-17 WangLX222 Document algorithm, code-size report, security audit and CLI demo
 
  5 files changed, 650 insertions(+), 55 deletions(-)
+9d9efd3 2026-12-17 WangLX222 Add contributor record and code/terminal evidence screenshots
+
+ 11 files changed, 124 insertions(+)
+436361c 2026-12-17 WangLX222 Add TYPE_CHECKING declarations for injected backend symbols in blank.py
+
+ 7 files changed, 46 insertions(+), 27 deletions(-)
 ```
 
 ## 6. 贡献说明
