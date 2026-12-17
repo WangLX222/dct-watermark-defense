@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dct-watermark-defense"
+version = "1.0.0"
+description = "DCT mid-frequency spread-spectrum zero-bit image watermark: embed, detect, benchmark, batch CLI and interactive shell"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "WangLX222" }]
+keywords = ["watermark", "DCT", "spread-spectrum", "image-forensics", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Security",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "numpy>=1.26,<2.0",
+    "scipy>=1.11",
+    "Pillow>=9.0",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+# 课程评测环境需要 torch 2.5.1+cpu（见 requirements.txt）；dctwm 核心功能不依赖 torch
+eval = ["torch==2.5.1+cpu"]
+dev = ["pyinstaller>=6.0"]
+
+[project.scripts]
+dctwm = "dctwm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dctwm*"]

@@ -3,10 +3,13 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .ipynb_checkpoints/
+.pytest_cache/
 
-# 自测输出
+# 自测输出与打包产物
 outputs/
 *.log
+build/
+dist/
 
 # IDE
 .idea/
