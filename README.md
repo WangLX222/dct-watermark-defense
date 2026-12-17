@@ -158,9 +158,9 @@ res = dctwm.embed_with_quality(rgb_uint8_image)   # res.embedded / res.psnr / re
 
 ## 安全性与质量保障
 
-- **静态安全审计**：`python tools/security_scan.py` 对 26 个独立开发源码文件（4076 行）扫描 10 条规则（动态执行/命令执行/网络/反序列化/混淆/原生库/删除），结果为 **PASS，0 命中**，详见 [`docs/SECURITY_AUDIT.md`](docs/SECURITY_AUDIT.md)；
+- **静态安全审计**：`python tools/security_scan.py` 对 26 个独立开发源码文件（4095 行）扫描 10 条规则（动态执行/命令执行/网络/反序列化/混淆/原生库/删除），结果为 **PASS，0 命中**，详见 [`docs/SECURITY_AUDIT.md`](docs/SECURITY_AUDIT.md)；
 - **单元测试**：`python -m unittest discover -s tests -v`，62 个用例全部通过（约 5 s）；
-- **代码行数**：`python tools/count_loc.py`，独立开发有效代码 **2787 行**（不含测试；含测试合计 3331 行，27 个文件），详见 [`docs/LOC_REPORT.md`](docs/LOC_REPORT.md)；
+- **代码行数**：`python tools/count_loc.py`，独立开发有效代码 **2797 行**（不含测试；含测试合计 3341 行，27 个文件），详见 [`docs/LOC_REPORT.md`](docs/LOC_REPORT.md)；
 - **许可证**：MIT（见 `LICENSE`）。第三方依赖 numpy（BSD-3）、scipy（BSD-3）、Pillow（HPND）、joblib（BSD-3）、PyTorch（BSD-3）均为宽松许可证，无 GPL 冲突；
 - **贡献记录**：见 [`docs/CONTRIBUTORS.md`](docs/CONTRIBUTORS.md)；
 - **真实应用案例**：`python -m dctwm demo` 生成逐样本图片、ROC 曲线、直方图与 `outputs/demo/demo_report.md`（场景、使用方式与效果见该报告）。

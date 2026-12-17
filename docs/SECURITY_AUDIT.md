@@ -1,8 +1,8 @@
 # 安全测试与代码审计报告
 
-- 生成时间：2026-12-17T19:16:24+08:00
+- 生成时间：2026-12-17T21:19:11+08:00
 - 扫描工具：`tools/security_scan.py`（静态规则扫描，可一键复现）
-- 扫描范围：26 个独立开发源码文件，共 4076 行
+- 扫描范围：26 个独立开发源码文件，共 4095 行
 - **结论：通过（PASS）** —— 命中规则数：0
 
 ## 1. 审计目标与方法
@@ -67,9 +67,9 @@
 | `dctwm/runtime.py` | 334 | `7f9e90008c4f899e27535217ef9e760c8d931ac85bfcda976f9c8da6ff8eac35` |
 | `dctwm/visualize.py` | 255 | `86ff2807b83d0c498b950e01c9cbf7625dc2a408d121bbba2ec98b69ecfa0b5a` |
 | `evaluate.py` | 91 | `02d33f3ccfd4179c1831ade4cd0617358564078e1d671de95a6358619b540eba` |
-| `submission/blank.py` | 86 | `de81b7deb0882df233c36e79114397fbf9b43dcf5860b28440d150bd08fc0dc4` |
+| `submission/blank.py` | 105 | `fd39a323746e40b859623790db03b20f93850c96ea875d10d803302e893744dd` |
 | `tools/count_loc.py` | 270 | `d875e3821b21398718f1be85abf9df64e94f83e02aca29bf1e74e06f9432b501` |
-| `tools/make_screenshots.py` | 338 | `218423609def0121ab2282da31b6cf4f0c35b66e1076169dfd8e511d18855c2a` |
+| `tools/make_screenshots.py` | 338 | `a3ae5cb41dacd97214333ece478cd4a8025fd33c09ca0d0ab1390ef8af59242f` |
 | `tests/test_attacks.py` | 124 | `782d25cc22a00196d07f499dad6318a5bf2ddc0c4ac5eebe7205f51cd44fdbf7` |
 | `tests/test_batch_visualize.py` | 92 | `06e58f6012b07e66ab267f9e077688bf25f142dc38edf1d8c825897c92f73c9d` |
 | `tests/test_benchmark.py` | 108 | `4102c7d3286100f07569d472523421bd49147c71133283b8cb550178024c172c` |

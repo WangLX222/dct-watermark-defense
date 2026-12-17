@@ -281,8 +281,8 @@ def render_terminal_png(
 # --------------------------------------------------------------------------- #
 CODE_SHOTS: list[tuple[str, str, str | None, int]] = [
     # (源码相对路径, 输出文件名, 起始定位文本（None 表示第 1 行）, 行数)
-    ("submission/blank.py", "code_01_submission_blank_defense.png", None, 52),
-    ("submission/blank.py", "code_02_submission_blank_detect.png", "def detect(", 40),
+    ("submission/blank.py", "code_01_submission_blank_defense.png", "def defense(", 44),
+    ("submission/blank.py", "code_02_submission_blank_detect.png", "def detect(", 36),
     ("dctwm/runtime.py", "code_03_runtime_engine.png", "class WatermarkEngine", 105),
     ("dctwm/metrics.py", "code_04_metrics_ssim.png", "def ssim(", 55),
     ("dctwm/attacks.py", "code_05_attacks_jpeg_blur.png", "def jpeg_compress(", 55),
