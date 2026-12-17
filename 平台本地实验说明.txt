@@ -1,0 +1,16 @@
+编辑 submission/blank.py，再运行 student/local_train_media.py。
+模型训练只在本地完成。此包不含正式测试数据、隐藏标签或教师答案。
+本地自测数据和指标不代表正式评分。
+[
+  {
+    "action": "exclude-private-test-assets-and-reference-code"
+  },
+  {
+    "action": "derive-training-only-dataset-loader",
+    "sourceNumber": "10"
+  },
+  {
+    "path": "data/synth_images.npz",
+    "action": "exclude-fixed-images-and-generator;publish-independent-prepared-seed1042-data"
+  }
+]
